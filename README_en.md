@@ -9,29 +9,24 @@
 
 ## Usage
 
-### Shortcut Buttons
-Two shortcut buttons are added to the right side of the player controls:
+### Player controls
 
-- Rotate Video button: Click to rotate the video clockwise by 0 degrees
-- Fill Screen button: Click to toggle fullscreen fill mode
+Rotate turns the picture clockwise by 90°. Hover for the current angle. Fill, horizontal flip, vertical flip and picture-in-picture have their own buttons. When space is tight, open **⋯ Video tools** for the flips and picture-in-picture. Press Esc to close the panel.
 
-![buttons](https://github.com/zhzLuke96/ytp-rotate/raw/master/docs/btns.png)
+### Fullscreen zoom and pan
 
-> Red box shows script additions
+In Chrome on macOS, point at a detail and pinch or use Ctrl + wheel to zoom between 1× and 4×. While zoomed in, slide two fingers in any direction to pan without pressing down. You can also scroll or drag with the primary mouse button. Panning stops at the picture edge.
 
-### Right Click Menu
-Right click on the video player to see added options:
+Press R, click **1×**, or pinch back to the original scale to restore the view with its rotation, flips and fill. Scroll down at 1× to see related videos. Leaving fullscreen or switching videos also resets local zoom.
 
-- Toggle Script: Turn the script on/off to avoid conflicts with other scripts
-- Rotate 90°: Show/toggle rotation angle  
-- Fill Screen: Show/toggle fullscreen fill mode
-- Flip Horizontal: Show/toggle horizontal flip
-- Flip Vertical: Show/toggle vertical flip
-- Picture-in-Picture: Show/toggle picture-in-picture mode
+### Right-click preferences
 
-![menu](https://github.com/zhzLuke96/ytp-rotate/raw/master/docs/menu.png)
+All four switches start enabled. Your browser remembers each choice.
 
-> Red box shows script additions
+- **Enable ytp-rotate** controls the whole script. Right-click to enable it again.
+- **Fullscreen zoom** restores the original framing when switched off.
+- **Two-finger pan while zoomed** can be switched off to use ordinary scrolling for recommendations even while zoomed in. Mouse dragging remains available.
+- **Scroll for fullscreen recommendations** can be switched off to block scrolling down on the video from opening recommendations. Scrolling inside an open list still works.
 
 ## Issues
 
