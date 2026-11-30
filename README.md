@@ -1,6 +1,8 @@
 # ytp-rotate - 油管视频旋转脚本
 
-油管视频旋转插件。Tampermonkey脚本。 
+这是一款用于 YouTube 播放器的 Tampermonkey 脚本。原作者是 zhzLuke96，此 fork 由 Eterpy 维护。[原项目](https://github.com/zhzLuke96/ytp-rotate) · [Eterpy 维护版](https://github.com/Eterpy/ytp-rotate)
+
+在已启用 Tampermonkey 的浏览器中打开安装链接，然后确认安装。**[一键安装 Eterpy 维护版](https://raw.githubusercontent.com/Eterpy/ytp-rotate/master/ytp-rotate.user.js)**
 
 ## 功能
 

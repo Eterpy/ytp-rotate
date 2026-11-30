@@ -1,5 +1,9 @@
 # ytp-rotate - YouTube Video Rotator UserScript
 
+zhzLuke96 created the original YouTube player userscript. Eterpy maintains this fork. [Original project](https://github.com/zhzLuke96/ytp-rotate) · [Eterpy's fork](https://github.com/Eterpy/ytp-rotate)
+
+Open the install link in a browser with Tampermonkey enabled, then confirm the installation. **[Install Eterpy's version](https://raw.githubusercontent.com/Eterpy/ytp-rotate/master/ytp-rotate.user.js)**
+
 ## Features
 - Rotate the video player view 
 - Flip video horizontally
